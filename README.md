@@ -2,29 +2,33 @@
 
 # Hi, I'm Tejas Karambe 👋
 
-### Full-Stack Developer & ERP Specialist • React • Java • Spring Boot
+### Software Engineer – Frontend | React.js & TypeScript • Learning Java & Spring Boot
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%26+ERP+Specialist;React+%2B+TypeScript+%2B+TanStack+Query;Java+21+%2B+Spring+Boot+%2B+PostgreSQL;Engineering+resilient%2C+production-grade+systems" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Software+Engineer+%E2%80%93+Frontend+(React+%26+TypeScript);Enterprise+ERP+Interfaces+for+10%2C000%2B+Users;TanStack+Query+%E2%80%A2+Material+UI+%E2%80%A2+Redux+Toolkit;Learning+Java+%26+Spring+Boot+via+Personal+Projects" alt="Typing animation" />
 
 <p>
-  <a href="https://github.com/TejasKarambe">
-    <img src="https://img.shields.io/github/followers/TejasKarambe?label=Followers&style=for-the-badge&color=181717&logo=github" alt="GitHub followers" />
+  <a href="https://tejaskarambe.in">
+    <img src="https://img.shields.io/badge/Portfolio-tejaskarambe.in-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/tejas-karambe-304027391">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
+  <a href="https://www.hackerrank.com/profile/Tejaskarambe_tk">
+    <img src="https://img.shields.io/badge/HackerRank-Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+  </a>
   <a href="mailto:tejaskarambe.tk@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://apex-finance-lilac.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-ApexFinance-36BCF7?style=for-the-badge&logo=vercel" alt="Live Demo" />
+  <a href="https://github.com/TejasKarambe">
+    <img src="https://img.shields.io/github/followers/TejasKarambe?label=Followers&style=for-the-badge&color=181717&logo=github" alt="GitHub followers" />
   </a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Active%20Users%20Served-10%2C000%2B-blue?style=flat-square" alt="Users Served" />
-  <img src="https://img.shields.io/badge/Production%20ERP%20Modules-4%2B-emerald?style=flat-square" alt="ERP Modules" />
-  <img src="https://img.shields.io/badge/Code%20Autonomy-70--80%25-violet?style=flat-square" alt="Code Autonomy" />
+  <img src="https://img.shields.io/badge/Frontend%20Experience-1.5%2B%20Years-36BCF7?style=flat-square" alt="Frontend Experience" />
+  <img src="https://img.shields.io/badge/Production%20Users-10%2C000%2B-blue?style=flat-square" alt="Users Served" />
+  <img src="https://img.shields.io/badge/ERP%20Modules-5%2B-emerald?style=flat-square" alt="ERP Modules" />
+  <img src="https://img.shields.io/badge/UI%20Feature%20Delivery-70--80%25-violet?style=flat-square" alt="UI Feature Delivery" />
   <img src="https://img.shields.io/badge/Location-Pune%2C%20India-orange?style=flat-square" alt="Location" />
 </p>
 
@@ -34,137 +38,140 @@
 
 ## 👨‍💻 About Me
 
-I am a **Full-Stack Developer** with production experience architecting enterprise-grade ERP modules for university institutions at **Software Development Cell (SDC), Dr. D. Y. Patil Unitech Society**.
+I am a **Frontend Software Engineer** with **1.5+ years of experience** building React and TypeScript interfaces for production enterprise ERP applications at **Software Development Cell (SDC), Dr. D. Y. Patil Unitech Society**.
 
-- 🔭 **Frontend Engineering:** React.js, Next.js, TypeScript/JavaScript (ES6+), Material UI (MUI), Tailwind CSS, TanStack Query, and Redux Toolkit.
-- ⚙️ **Backend & Microservices:** Java 21, Spring Boot, Spring Security (JWT), Spring Data JPA, Hibernate ORM, and RESTful API Design.
-- 🗄️ **Databases & Persistence:** PostgreSQL (Neon), MySQL, SQL Server, IndexedDB (Dexie.js), and in-device state management.
-- 🚀 **Production Impact:** Led frontend delivery for Examination, Library, Student/Staff, and Recruitment ERP modules used daily by **10,000+ university stakeholders**, delivering 70–80% of UI features end-to-end independently.
+- 🔭 **Core Frontend Stack:** React.js, TypeScript, JavaScript (ES6+), Next.js, Material UI (MUI), Tailwind CSS, TanStack Query, Redux Toolkit, and React Hook Form.
+- 🚀 **Production Impact:** Manage end-to-end frontend delivery for **5+ university ERP modules** (Examination, Library, Student/Staff Management, Accounts, Store, Admission, and Recruitment) serving **10,000+ students, faculty, and staff**, independently delivering **70–80%** of assigned UI features.
+- 🌱 **Currently Learning (Personal Projects):** Building backend REST APIs with **Java 21, Spring Boot, Spring Security (JWT), and PostgreSQL (Neon)** in personal projects like *TanStack Playground* and *ApexFinance* to deepen my full-stack systems understanding.
+- 🎯 **Open To:** Frontend Developer / React.js Engineer roles with product and enterprise engineering teams.
 
 ```text
-Frontend Layer      → React / Next.js / TypeScript / TanStack Query
-                            ↓  (RESTful Contracts / OpenAPI)
-Security & API Gate → Spring Boot / Spring Security / Stateless JWT
-                            ↓
-Business Logic      → Service Layer / Transactional Calculations
-                            ↓
-Persistence Layer   → Spring Data JPA / Hibernate ORM
-                            ↓
-Database Engine     → PostgreSQL (Neon) / MySQL / SQL Server
+Frontend Layer (Production Focus) → React / TypeScript / TanStack Query / MUI / RHF
+                                        ↓  (REST API Contracts / Swagger OpenAPI)
+API & Security (Personal Study)   → Spring Boot / Spring Security / Stateless JWT
+                                        ↓
+Persistence Layer                 → Spring Data JPA / PostgreSQL (Neon) / IndexedDB
 ```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend & State Management
+### Frontend, State & Forms
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,redux" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,html,css,tailwind,materialui,redux" alt="Frontend technologies" />
 </p>
+<sub>Also experienced with: <b>TanStack Query</b> · <b>TanStack Router</b> · <b>React Hook Form</b> · <b>IndexedDB</b> · <b>PWA / Service Workers</b></sub>
 
-### Backend, Frameworks & APIs
+### Tools & Engineering Workflow
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=git,github,azure,postman,vite,vscode,vercel" alt="Tools and DevOps" />
 </p>
+<sub>Workflow: <b>Azure DevOps CI/CD</b> · <b>Swagger / OpenAPI</b> · <b>Agile / Scrum</b> · <b>Code Reviews</b></sub>
 
-### Databases & Cloud Storage
+### Backend & Databases *(Currently Learning via Personal Projects)*
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Database technologies" />
-</p>
-
-### DevOps, Testing & Tooling
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,azure,postman,maven,vscode,docker,vercel" alt="Tools and DevOps" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql" alt="Backend learning technologies" />
 </p>
 
 ---
 
 ## 💼 Professional Experience
 
-### **Software Developer** — *Software Development Cell (SDC), Dr. D. Y. Patil Unitech Society*
+### **Software Developer (Front End)** — *Software Development Cell (SDC), Dr. D. Y. Patil Unitech Society*
 *Jun 2025 — Present | Pune, India*
-- Own frontend delivery for 4 mission-critical university ERP modules: **Examination, Library, Student/Staff Management, and Recruitment**, serving **10,000+ active students, faculty, and administrative users**.
-- Independently build and ship **70–80% of UI features end-to-end**, translating complex governance rules into intuitive, role-based workflows.
-- Architect modular React component libraries and design clean RESTful API contracts upfront with the backend team, cutting integration rework by over **40%**.
-- Implement client-side caching with TanStack Query and state normalization to optimize rendering efficiency and reduce server round-trips.
+- Own and manage frontend development for complete university ERP modules — **Examination, Library, Student/Staff Management, Accounts, Store, Admission, and Recruitment** — used by **10,000+ students, faculty, and administrative staff**.
+- Translate complex institutional business rules into clear, role-based interfaces for Staff and Students in collaboration with product and backend teams.
+- Independently deliver **70–80%** of assigned UI features from requirements through deployment.
+- Integrate REST APIs and manage asynchronous server state with **TanStack Query** caching, keeping data tables with **10,000+ rows** responsive.
+- Build reusable React components with **Material UI** and **React Hook Form**, coordinate API contracts upfront, and ship via **Git** and **Azure DevOps CI/CD** pipelines.
 
 ### **Full Stack Developer Intern** — *Software Development Cell (SDC), Dr. D. Y. Patil Unitech Society*
 *Jan 2025 — May 2025 | Pune, India*
-- Developed responsive UI modules for faculty workload allocation and attendance tracking.
-- Implemented robust form validation using React Hook Form and real-time user notification toasts.
-- Participated in agile sprints, code reviews, and API testing using Postman and Swagger/OpenAPI.
+- Built individual pages within ERP modules, implementing structured forms and field-level validations using **React, Material UI, and React Hook Form**.
+- Integrated REST APIs using **Swagger/OpenAPI** documentation and **TanStack Query** following the team's component architecture.
+- Participated in Agile sprints, Git branching workflows, and code reviews prior to transitioning to a full-time frontend role.
 
 ---
 
 ## 🌟 Featured Projects
 
-### 💰 [ApexFinance — Enterprise Financial Engine](https://apex-finance-lilac.vercel.app/)
-**Full-Stack Wealth & Budget Management Platform**
+### 🧪 [TanStack Playground — Interactive Learning Platform](https://tanstack-playground.vercel.app/dashboard) `🚧 In Development`
+**Interactive Browser-Based Sandbox for the TanStack Ecosystem**
 
-A production-grade, full-stack personal wealth and budget management engine built with a modern React frontend and a Spring Boot microservice backend.
+An actively developed full-stack educational platform built to explore 13 TanStack libraries through real, editable, multi-file React and TypeScript sandboxes.
 
-- **Multi-Account Balances:** Track checking, savings, cash, and investments with real-time recalculations.
-- **Zero-Sum Transfers:** Move funds between accounts without skewing monthly income and expense cash flow reports.
-- **Proactive Budget Alerts:** Automated visual warnings when spending hits 80% and exceeds 100% of category limits.
-- **Cash Flow Analytics & CSV Export:** Monthly income-vs-expense metrics, category leaderboards, and instant CSV ledger export.
-- **Enterprise Security:** Spring Security with stateless JWT authentication and BCrypt password hashing backed by PostgreSQL (Neon).
+- **13 Modular Tracks:** Covers Query, Table, Router, Form, Virtual, Start, DB, Store, Pacer, Devtools, Ranger, Hotkeys, and AI across 54 curriculum topics.
+- **Dual-Pane IDE Workspace:** Collapsible theory panel, multi-file **Monaco Editor**, and isolated in-browser **CodeSandbox Sandpack** execution with a built-in console stream.
+- **Live Simulation Controls:** Adjust artificial network delays, toggle HTTP errors, test retry counts, and inspect cache behavior in real time.
+- **Search & Persistence:** Global `Ctrl+K` / `Cmd+K` command palette, offline `localStorage` editing, and optional JWT-authenticated sync with Spring Boot and Neon PostgreSQL.
 
-> **Tech Stack:** React · Spring Boot · Java 21 · PostgreSQL (Neon) · Spring Security · JWT · Tailwind CSS · REST API · Vite  
-> 🔗 **Links:** [Live Demo](https://apex-finance-lilac.vercel.app/) • [Frontend Repository](https://github.com/TejasKarambe/finance-client) • [Backend Repository](https://github.com/TejasKarambe/finance)
-
----
-
-### 📊 [CareerPulse — Job Application Tracker](https://tejaskarambe.github.io/CareerPulse/)
-**Offline-First Career Pipeline & Interview Management**
-
-A comprehensive job search management platform that combines a drag-and-drop application pipeline with rich analytics and interview scheduling.
-
-- **Drag-and-Drop Pipeline:** Move applications through *Applied, Screening, Interview, Offer*, and *Rejected* stages.
-- **Analytics Dashboard:** Funnel conversion rates, monthly application velocity, and salary benchmarks.
-- **Interview Calendar & Question Bank:** Built-in interview scheduling, structured meeting notes, and preparation questions.
-- **Data Portability & Offline Support:** In-device storage via IndexedDB, cookie preferences, and validated JSON import/export.
-
-> **Tech Stack:** React · Tailwind CSS · GSAP · Vite · IndexedDB · Browser Cookies  
-> 🔗 **Links:** [Live Demo](https://tejaskarambe.github.io/CareerPulse/) • [GitHub Repository](https://github.com/TejasKarambe/CareerPulse)
+> **Tech Stack:** React 19 · TypeScript · TanStack Router · TanStack Query · Monaco Editor · Sandpack · Tailwind CSS v4 · Spring Boot · PostgreSQL (Neon)  
+> 🔗 **Links:** [Live Preview](https://tanstack-playground.vercel.app/dashboard) • [Portfolio Case Study](https://tejaskarambe.in/projects/tanstack-playground)
 
 ---
 
-### ⌨️ [Typing Master — Typing Training Platform](https://tejaskarambe.github.io/TypingMaster/)
-**Offline-First Progressive Typing Trainer & Arcade**
+### 💰 [ApexFinance — Personal Finance & Budget App](https://apex-finance-lilac.vercel.app/)
+**Full-Stack Personal Project (React + Spring Boot)**
 
-A modern typing practice platform inspired by Monkeytype, engineered as an offline-first PWA.
+A personal finance application for tracking accounts, income, expenses, transfers, category budgets, and monthly cash flow.
 
-- **10-Level Progressive Curriculum:** Over 70 structured lessons progressing from home row keys to complex punctuation.
-- **Falling Words Arcade Game:** Interactive arcade mode with speed scaling, combo multipliers, lives, and high scores.
-- **Performance Analytics:** Historical WPM tracking, accuracy percentage, consistency metrics, and heatmaps for error-prone keys.
-- **Customizable Experience:** 10+ syntax themes, custom text import, sound feedback, and PWA installation.
+- **Account & Transaction Tracking:** Manage balances across accounts with live balance updates and monthly cash-flow charts.
+- **Budget Alerts:** Proactive visual alerts when category spending reaches **80%** and **100%** of configured limits.
+- **Data Export & Security:** CSV export for transaction records and **JWT-authenticated** login protecting client routes and REST endpoints.
 
-> **Tech Stack:** Vite · Dexie.js · IndexedDB · Service Workers · PWA  
-> 🔗 **Links:** [Live Demo](https://tejaskarambe.github.io/TypingMaster/) • [GitHub Repository](https://github.com/TejasKarambe/TypingMaster)
+> **Tech Stack:** React · Tailwind CSS · Vite · Java · Spring Boot · REST API · JWT · PostgreSQL (Neon)  
+> 🔗 **Links:** [Live Demo](https://apex-finance-lilac.vercel.app/) • [Frontend Repo](https://github.com/TejasKarambe/finance-client) • [Backend Repo](https://github.com/TejasKarambe/finance) • [Case Study](https://tejaskarambe.in/projects/apex-finance)
+
+---
+
+### 📊 [CareerPulse — Job Application Tracker](https://tejaskarambe.in/CareerPulse/)
+**Offline-First Frontend Pipeline & Analytics App**
+
+A frontend application for managing job applications through a visual Kanban pipeline with offline IndexedDB persistence.
+
+- **Drag-and-Drop Pipeline:** Move applications seamlessly from *Applied* to *Offer*.
+- **Interview Calendar & Analytics:** Track interview schedules, conversion funnels, work arrangement splits, and application stats.
+- **Portable Offline Storage:** Local IndexedDB persistence with **JSON import/export** for backup and cross-device portability.
+
+> **Tech Stack:** React · Tailwind CSS · GSAP · Vite · IndexedDB  
+> 🔗 **Links:** [Live Demo](https://tejaskarambe.in/CareerPulse/) • [GitHub Repository](https://github.com/TejasKarambe/CareerPulse) • [Case Study](https://tejaskarambe.in/projects/career-pulse)
+
+---
+
+### ⌨️ [Typing Master — Typing Practice App](https://tejaskarambe.in/TypingMaster/)
+**Installable Offline Progressive Web App (PWA)**
+
+A JavaScript-based typing practice platform built as an installable offline PWA with structured progression and performance analytics.
+
+- **70+ Structured Lessons:** Guided curriculum from home row fundamentals onward, plus a falling-words arcade game.
+- **Speed & Weak-Key Analytics:** Tracks WPM, accuracy, consistency timelines, and error-prone characters.
+- **Offline PWA Support:** Asset caching via Service Workers and progress storage in IndexedDB, paired with customizable themes.
+
+> **Tech Stack:** JavaScript · Vite · PWA · Service Workers · IndexedDB  
+> 🔗 **Links:** [Live Demo](https://tejaskarambe.in/TypingMaster/) • [GitHub Repository](https://github.com/TejasKarambe/TypingMaster) • [Case Study](https://tejaskarambe.in/projects/typing-master)
 
 ---
 
 ## 🚀 Projects Overview
 
-| Project | Description | Tech Stack | Live Demo | Source Code |
-|---|---|---|---|---|
-| **[ApexFinance](https://apex-finance-lilac.vercel.app/)** | Full-stack wealth & budget engine with 80% alerts, multi-accounts & CSV export | React · Spring Boot · Java 21 · PostgreSQL · JWT | [Launch App](https://apex-finance-lilac.vercel.app/) | [Frontend](https://github.com/TejasKarambe/finance-client) / [Backend](https://github.com/TejasKarambe/finance) |
-| **[CareerPulse](https://tejaskarambe.github.io/CareerPulse/)** | Offline-first job application tracker with Kanban pipeline & analytics | React · Tailwind CSS · GSAP · IndexedDB | [Launch App](https://tejaskarambe.github.io/CareerPulse/) | [Repository](https://github.com/TejasKarambe/CareerPulse) |
-| **[Typing Master](https://tejaskarambe.github.io/TypingMaster/)** | Progressive typing training platform with 70+ lessons & arcade game | Vite · Dexie.js · IndexedDB · Service Workers · PWA | [Launch App](https://tejaskarambe.github.io/TypingMaster/) | [Repository](https://github.com/TejasKarambe/TypingMaster) |
+| Project | Status | Summary | Tech Stack | Live Demo | Links |
+|---|---|---|---|---|---|
+| **[TanStack Playground](https://tanstack-playground.vercel.app/dashboard)** | `In Development` | Interactive sandbox platform for 13 TanStack libraries with Monaco & Sandpack | React 19 · TypeScript · TanStack · Monaco · Sandpack · Spring Boot | [Launch App](https://tanstack-playground.vercel.app/dashboard) | [Case Study](https://tejaskarambe.in/projects/tanstack-playground) |
+| **[ApexFinance](https://apex-finance-lilac.vercel.app/)** | Completed | Personal finance & budget tracker with 80%/100% alerts, charts & CSV export | React · Tailwind CSS · Spring Boot · JWT · PostgreSQL | [Launch App](https://apex-finance-lilac.vercel.app/) | [Frontend](https://github.com/TejasKarambe/finance-client) / [Backend](https://github.com/TejasKarambe/finance) |
+| **[CareerPulse](https://tejaskarambe.in/CareerPulse/)** | Completed | Offline-first job application tracker with Kanban board, calendar & analytics | React · Tailwind CSS · GSAP · Vite · IndexedDB | [Launch App](https://tejaskarambe.in/CareerPulse/) | [Repository](https://github.com/TejasKarambe/CareerPulse) |
+| **[Typing Master](https://tejaskarambe.in/TypingMaster/)** | Completed | Installable PWA typing trainer with 70+ lessons, arcade mode & weak-key stats | JavaScript · Vite · PWA · Service Workers · IndexedDB | [Launch App](https://tejaskarambe.in/TypingMaster/) | [Repository](https://github.com/TejasKarambe/TypingMaster) |
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Verified Certifications
 
-- **Master of Computer Applications (MCA)**  
-  *Savitribai Phule Pune University (SPPU) | 2023 — 2025*  
-  **Score:** CGPA: 7.65 / 10  
-  *Focus:* Enterprise Application Architecture, Distributed Systems, Advanced Database Systems, Software Engineering.
+### Academic Background
+- **Master of Computer Applications (MCA)** — *Savitribai Phule Pune University (2023 — 2025)* · **CGPA: 7.65 / 10**
+- **Bachelor of Computer Applications (BCA)** — *Gondwana University (2020 — 2023)* · **CGPA: 9.14 / 10**
 
-- **Bachelor of Computer Applications (BCA)**  
-  *Gondwana University | 2020 — 2023*  
-  **Score:** CGPA: 9.14 / 10 *(First Class with Distinction)*  
-  *Focus:* Data Structures & Algorithms, Core Java, Web Technologies, Database Management Systems.
+### Verified Skill Certificates
+- 🏆 **HackerRank:** [Java (Basic) — Verified](https://www.hackerrank.com/profile/Tejaskarambe_tk) · [SQL (Basic) — Verified](https://www.hackerrank.com/profile/Tejaskarambe_tk)
 
 ---
 
@@ -204,6 +211,10 @@ A modern typing practice platform inspired by Monkeytype, engineered as an offli
 
 <div align="center">
 
+<a href="https://tejaskarambe.in">
+  <img src="https://img.shields.io/badge/Portfolio-tejaskarambe.in-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+&nbsp;
 <a href="https://github.com/TejasKarambe">
   <img src="https://img.shields.io/badge/GitHub-TejasKarambe-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
